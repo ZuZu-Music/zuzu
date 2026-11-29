@@ -3,12 +3,52 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex, nofollow" /><!-- pre-MVP: remove at real launch -->
 
-  <title>Zuzu — Get closer than a follow</title>
-  <meta name="description" content="Hear new music before it’s released, get a direct line to the artists you love, and find the other fans who hear it the way you do. $2 a month for one artist’s Fan Community. Streaming stays free." />
+  <title>Zuzu — Free music and fan communities for independent artists</title>
+  <meta name="description" content="Stream music free on Zuzu, and join an independent artist’s Fan Community: a direct line to them, their Vault, and the fans who hear it like you do." />
 
   <link rel="canonical" href="https://zuzu.music/" />
+
+  <!-- Who we are, for search: the site name Google shows ("Zuzu"), the logo and the accounts that are ours. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://zuzu.music/#organization",
+        "name": "Zuzu",
+        "legalName": "Zuzu Technologies Inc.",
+        "url": "https://zuzu.music/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://zuzu.music/assets/zuzu-social.png",
+          "width": 1080,
+          "height": 1080
+        },
+        "email": "admin@zuzu.music",
+        "sameAs": [
+          "https://www.instagram.com/zuzuforfans/",
+          "https://www.instagram.com/zuzuforartists/",
+          "https://www.linkedin.com/company/zuzuapp/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://zuzu.music/#website",
+        "name": "Zuzu",
+        "alternateName": [
+          "Zuzu Music",
+          "zuzu.music"
+        ],
+        "url": "https://zuzu.music/",
+        "publisher": {
+          "@id": "https://zuzu.music/#organization"
+        }
+      }
+    ]
+  }
+  </script>
 
   <!-- Open Graph / social -->
   <meta property="og:type" content="website" />
